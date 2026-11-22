@@ -56,3 +56,7 @@ The Supabase development MCP connector used by maintainers is distinct from the 
 ## Contract acceptance suite
 
 Cross-tenant references; revoked membership during job execution; role downgrade with unexpired token; expired proposal; forged approval; repeated webhook; conflicting request key; concurrent reschedule; message opt-out between prepare and send; incomplete external payment response; PHI in errors/logs; malicious note attempting prompt injection; patient-portal privilege escalation; unauthorized export download.
+
+## Proposed terminology operation parity
+
+Apply [TERM-07/09/10](TERMINOLOGY-SERVICE.md): availability, search, lookup and date/edition validation are bounded read operations; import preview/staging, activation and aliases have separate administration permissions. Permitted exports share the existing export boundary. REST/MCP/worker paths use one domain policy and entitlement check, with role/tenant/revocation tests and no direct database tools. A1/A3/A4 must finalize names, schemas and shared refusals before endpoints are implemented. Authorized callers can distinguish unavailable content from invalid terminology; unauthorized callers cannot enumerate another tenant's catalog. AI candidates remain reviewed drafts.

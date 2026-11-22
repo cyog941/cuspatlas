@@ -172,6 +172,8 @@ Start with the [design specification](docs/superpowers/specs/2026-11-03-dental-p
 
 [Optional dental AI extensions and qualification plan](docs/DENTAL-AI-EXTENSIONS.md) — candidate benchmarks, reviewed image assistance and later 3D segmentation; no model dependency or change to current release scope.
 
+[Terminology service specification and build sequence](docs/TERMINOLOGY-SERVICE.md) — versioned search, validation and private authorized imports; free/open-source software with no bundled licensed code sets.
+
 ## Get involved
 
 **Dental teams:** help define workflow exceptions, migration expectations, and measurable time savings. Use synthetic examples; never include patient information in issues, screenshots, logs, or fixtures.

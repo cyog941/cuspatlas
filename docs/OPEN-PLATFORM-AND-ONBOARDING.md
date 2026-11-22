@@ -82,3 +82,7 @@ Before shipping, document supported deployment combinations and reproduce instal
 ## Optional model and benchmark portability
 
 Apply [DAI-01 and DAI-07](DENTAL-AI-EXTENSIONS.md) to future dental-AI candidates: qualify code, weights, base models, datasets and redistribution/commercial-hosting terms separately. Public availability is not rights approval. Our adapters, evaluation tooling, API/MCP and deployment support stay open/free. No shipped feature may depend on a research-only/noncommercial artifact or lack a lawful supported self-hosted path. Bring-your-own models still require qualification. Show hardware, inference cost, retention and offline/failure limits; no automatic downloads or required accounts for core operation. These requirements gate only a selected optional extension.
+
+## Bring your own terminology
+
+Apply [TERM-01/07/08](TERMINOLOGY-SERVICE.md): the engine, import adapters, configuration checks, administration and API/MCP remain free/open source. Support protected provider credentials or private licensed imports with preview, edition selection, health/expiry and recovery guidance. Show third-party costs and rights limitations separately. A supplied license is not automatically sufficient for software or hosted use; qualify each deployment and content operation. Never ship the actual licensed catalog in the public application. Synthetic setup needs no terminology subscription; real use needs an authorized source and a compatible history-retention arrangement.

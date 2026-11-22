@@ -113,3 +113,7 @@ Transition sets are required for appointment, appointment request, claim, paymen
 ## What this page does not do
 
 It does not decide clinical policy, payer behaviour, device support or pricing. Those remain open decisions in the plans and gates in the qualification matrix. The 2026-11-03 correction pass aligns the reviewed refusal and audit contracts; implementation tests must prove conformance. Unique planned ADR identities are reserved in [ADR-REGISTRY](ADR-REGISTRY.md).
+
+## Proposed terminology ownership and reference extension
+
+B owns the catalog and terminology reference contract under [TERM-01–10](TERMINOLOGY-SERVICE.md); C owns clinical decisions/history, A publishes transport parity and M reconciles imports. Define an opaque `terminologyEntryRef` resolving to system, immutable release and entry identity, with a service-date validation basis; an entry reference alone does not assert clinical correctness or coverage. Consumers use the same contract rather than parallel dictionaries. Final fields, refusal mapping and schemas require a versioned additive proposal against current backend contracts before implementation. Preserve legacy consumers during the documented compatibility window; unknown legacy editions stay unresolved, never implicitly current. This section does not change existing implemented payloads or enums.

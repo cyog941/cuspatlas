@@ -304,3 +304,7 @@ No UI layout, PDF rendering, printing pipeline, provider SDK client, collection-
 ## Optional reuse of reviewed image evidence
 
 [DAI-06](../../DENTAL-AI-EXTENSIONS.md) is an optional later consumer of clinician-accepted findings and qualified original-image references. It may reduce attachment/narrative preparation effort, but cannot invent medical necessity, infer completed treatment or codes, modify diagnostic evidence, or submit a claim based on raw model output. Existing CL-01–12 workflows, authority checks, clearinghouse qualification and reconciliation remain authoritative. Claims must still work with all image-AI extensions disabled; no existing B task or release milestone depends on a research model.
+
+## Terminology follow-on implementation
+
+Apply [TERM-01–10 and its execution sequence](../../TERMINOLOGY-SERVICE.md). B owns the catalog/reference contract; B-S4 retains the real-content rights gate. B9 adds the synthetic engine and private import/provider port; B5 consumes terminology provenance separately from benefits, and B6 binds claim versions to explicit system/release/service-date validation without silently changing coding. B10 proves history, outage/expiry, compatibility and isolation scenarios. Use additive contracts and fictional fixtures first. Do not bundle the supplied catalog or licensed entries, alter existing task dependencies or make a terminology match equivalent to payer acceptance.

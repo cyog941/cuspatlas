@@ -454,3 +454,7 @@ No UI layout, screen design or interaction design is included. The huddle projec
 ## Optional follow-on dental AI packages
 
 Use [DAI-01–08 and the follow-on execution table](../../DENTAL-AI-EXTENSIONS.md) as candidate extensions of A-S2/A-S3/A11/A12. Do not renumber tasks or reopen completed synthetic work. Preserve A-D6: clinical image interpretation is excluded from first release absent an explicit later scope decision. First qualify artifact rights and a task-specific evaluation protocol; then compare at most one qualified benchmark and one model in a bounded experiment. MMOral/OralGPT are candidates, not selected dependencies. The tooth-detection repository is reference-only while its dataset/weights are unavailable. No real-provider enablement follows automatically from a synthetic or public benchmark pass. Failure or deferral affects this extension only.
+
+## Terminology follow-on implementation
+
+Apply [TERM-04/05/07/09/10](../../TERMINOLOGY-SERVICE.md). A1/A3/A4 register the additive versioned terminology contract, read/admin scopes and operation catalog; A2/A6 expose parity; A7/A8 verify cross-tenant and revoked authorization, including jobs and caches. A11 keeps candidate retrieval draft-only and prevents fabricated codes or unreviewed coding changes. A15 exports only authorized clinical references/content. No direct SQL, raw query logging, licensed dataset fixtures or silent external-model transmission. Finalize schemas against the current backend before implementation; this plan does not assert live endpoints.

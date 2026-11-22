@@ -795,3 +795,7 @@ Each P1 capability row from [the capability matrix](CAPABILITIES.md) maps to at 
 ## Optional dental AI scenarios — separate from the core release pack
 
 The [future extension scenarios](DENTAL-AI-EXTENSIONS.md#acceptance-scenarios-for-future-extension-implementation) cover model rights, unavailable providers, stale evaluations, cross-tenant/revoked access, changed patient association, injection, numbering ambiguity, clinician corrections, claims evidence, disablement and runtime isolation. They are proposed and unexecuted, and gate only an explicitly selected extension. Do not add a model, external dataset, GPU or network call to the existing synthetic suite, or turn these into first-release blockers. Existing permissions, clinical correctness and operational gates remain in force.
+
+## Terminology service acceptance
+
+[TERM-10](TERMINOLOGY-SERVICE.md#term-10-required-evidence-before-feature-acceptance) is the authoritative synthetic scenario set for future terminology work. Require version/date/system ambiguity, staged import atomicity, revoked and cross-tenant access including caches/jobs/exports, expired rights/provider outages, existing-client compatibility, unresolved migration mappings and immutable clinical/claim history. Demonstrate that recognized terminology does not imply coverage or clinical correctness. Public evidence uses fictional content only; separately record real-source rights and qualification before activation. These scenarios qualify the added feature, not retrospectively assert changes to completed backend work.

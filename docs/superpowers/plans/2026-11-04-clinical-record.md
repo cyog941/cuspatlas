@@ -706,3 +706,7 @@ Chart semantics, perio calculation, template enforcement, amendment authority, t
 ## Optional clinician-reviewed image findings
 
 [DAI-04–05 and DAI-08](../../DENTAL-AI-EXTENSIONS.md) defines future image-linked proposals, not automatic charting. A separately qualified extension must preserve original image/version references, distinguish observed restorations from proposed or completed treatment, and require authorized clinician accept/correct/reject commands. Unknown tooth numbering or orientation cannot be silently converted. Models cannot sign notes, assign completed procedures or replace signed history. Keep existing manual clinical workflows and release scope unchanged; no current C task waits for a model or dataset.
+
+## Terminology follow-on implementation
+
+Consume B's [terminology reference contract](../../TERMINOLOGY-SERVICE.md), especially TERM-02/05/06/09. C9/C11/C12/C14 record explicit system/release and service-date basis through additive contracts; C10 preserves signed history and amendment rules. C18 proves catalog changes leave existing notes, rendered procedures and accepted estimates intact. Unknown imported editions remain explicit exceptions. Search and AI suggestions never establish a completed procedure or authorize a clinical coding change. Existing synthetic interfaces and UI deferral remain unchanged.

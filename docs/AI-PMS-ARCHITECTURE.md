@@ -84,3 +84,7 @@ Each follow-on plan must name its owner, dependencies, contracts, evaluation fix
 ## Optional imaging-AI boundary
 
 [DAI-01–08](DENTAL-AI-EXTENSIONS.md) defines optional, separately qualified imaging-model adapters. Preserve the TypeScript/PostgreSQL core, shared policy layer, deterministic domain commands and current synthetic adapter. No new runtime or schema is authorized here. Model output is a versioned, untrusted proposal or derivative; I owns image provenance, C owns clinical acceptance, and B may reuse accepted evidence only through existing claim controls. All extensions default off and must fail without interrupting core workflows. This is future scope, not an implementation or new first-release prerequisite.
+
+## Terminology module
+
+The proposed [terminology service](TERMINOLOGY-SERVICE.md) is a module behind the existing domain policy layer, with private import/provider adapters and versioned references consumed by clinical, revenue-cycle and migration workflows. It adds no compulsory microservice, model or database. All transports share authorization, entitlement checks, audit and deterministic results. Content licensing is separate from free/open-source software; neither a terminology match nor an AI suggestion establishes a performed procedure, medical necessity or coverage. Additive compatibility and historical immutability are mandatory.

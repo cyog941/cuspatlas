@@ -290,3 +290,7 @@ No extraction tool for a specific incumbent, no dual-write mechanism and no migr
 - Opening balances, unapplied credit and outstanding claim figures now use the shared `Money` contract, and `balanceComparison` carries `Money` values rather than separate minor-unit and currency fields.
 - The reconciliation report is a projection over the run and the target contracts, not a new financial authority. It reads B1 and B5 records and never posts them.
 - Typed command contracts and refusal sets were written for all ten tasks. They are proposed shapes, not a published OpenAPI contract until M1 and M10 land.
+
+## Terminology follow-on implementation
+
+Apply [TERM-01/03/06/08/09/10](../../TERMINOLOGY-SERVICE.md). M2/M3 preserve source terminology/system/edition/date, stage authorized mappings and support dry runs without executing uploaded code. M4/M6 reconcile ambiguous or missing editions with explicit counts and owned exceptions; never map automatically to the latest edition. M7 preserves lawful history with an agreed retention arrangement, M9 owns private provider/import configuration, expiry and recovery, and M10 proves exports, portability, compatibility and isolation. Use fictional fixtures publicly and licensed content only in qualified private environments. These additions reuse current import machinery and do not change completed backend contracts.

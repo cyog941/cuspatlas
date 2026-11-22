@@ -270,3 +270,7 @@ No viewer, measurement tool, printing pipeline, diagnostic interpretation or dir
 - The `imageRef` handle is minted by I3 and consumed only by C15. This is a deliberate one-way contract: imaging owns storage, digest, patient association and matching, and no clinical table stores those fields. The earlier clinical-side `matchStatus` and `correctReferenceAssociation` were removed from C, not duplicated here.
 - No `Money` field exists in this plan. The shared `Money` contract is cited so that any later monetary field (for example an export cost line) cannot arrive as a scalar pair.
 - Typed command contracts and refusal sets were written for all nine tasks. They are proposed shapes, not a published OpenAPI contract until I1 and I9 land.
+
+## Optional follow-on image-analysis packages
+
+[DAI-03–05 and DAI-07–08](../../DENTAL-AI-EXTENSIONS.md) extends the future use of I1/I3/I4/I5/I9 only after separate qualification. Preserve opaque DICOM handling until I-S2 closes, immutable originals, association checks and independent derivative provenance. No AI model closes sensor/driver, parser, rendering or clinical qualification. DentalSegmentator is a later 3D candidate; it does not supply individual tooth numbering. Any later 2D numbering/restoration assistant needs explicit dentition/notation/orientation mapping, unknown states and clinician review. No diagnostic/measurement claim is added to the pilot. Do not change current schemas, runtime dependencies or completed task evidence for this planning addition.

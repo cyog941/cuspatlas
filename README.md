@@ -170,6 +170,8 @@ Start with the [design specification](docs/superpowers/specs/2026-11-03-dental-p
 
 [Acceptance scenarios](docs/ACCEPTANCE-SCENARIOS.md) · [Workflow and role matrix](docs/WORKFLOW-ROLE-MATRIX.md) · [Architecture decisions](docs/ADR-REGISTRY.md)
 
+[Optional dental AI extensions and qualification plan](docs/DENTAL-AI-EXTENSIONS.md) — candidate benchmarks, reviewed image assistance and later 3D segmentation; no model dependency or change to current release scope.
+
 ## Get involved
 
 **Dental teams:** help define workflow exceptions, migration expectations, and measurable time savings. Use synthetic examples; never include patient information in issues, screenshots, logs, or fixtures.

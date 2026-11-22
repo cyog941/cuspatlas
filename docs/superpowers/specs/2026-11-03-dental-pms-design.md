@@ -286,9 +286,6 @@ Sources and observation scope: [research ledger](../../RESEARCH.md).
 
 Detailed observed/untested boundaries and the remaining instrumented-analysis gate: [reference PMS analysis coverage](../../WORKFLOW-RESEARCH-COVERAGE.md). Visible payment-plan lifecycle states require separate signature, schedule, collection and closure facts in our model. Statements require a versioned balance snapshot, service-date/cutoff basis, freshness indication and distinct generation/delivery/print events. These are proposed requirements derived from UI observation, not verified reference PMS transaction semantics.
 
+## Optional dental AI extensions — 2026-11-22
 
-
-
-
-
-
+The [dental AI extension contract](../../DENTAL-AI-EXTENSIONS.md) adds DAI-01–08 for optional image-model evaluation, reviewed image assistance and later 3D segmentation. It references ADA validation guidance, MMOral/OralGPT, DentalSegmentator and a reference-only tooth-detection project. No clinical model or dataset is approved for inclusion. Existing first-release scope, administrative/draft-only AI, diagnostic exclusions and backend contracts remain unchanged. Any future interpretation feature requires an explicit scope decision and its own rights, clinical and operational qualification. All CuspAtlas functionality remains open/free; no proprietary-only dependency may become necessary to a shipped extension. These packages do not block claims, migration, current backend delivery or UI planning.

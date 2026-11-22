@@ -702,3 +702,7 @@ Chart semantics, perio calculation, template enforcement, amendment authority, t
 - Imaging ownership is now split cleanly: I owns the image object, digest, patient association and match decision; C15 keeps only the encounter link. The `matchStatus` field and `correctReferenceAssociation` command were removed from this plan rather than deprecated.
 - The relationship-derived signer authority used by C13 still resolves through S5, and the relationship scope names that S5 owns are not yet registered in the shared scope registry. That registration remains an open item with the owner of `docs/SHARED-CONTRACTS.md`.
 - Typed command contracts were not retrofitted to every clinical task in this pass; only the shared types and the tasks whose ownership changed were tightened. The four newer plans received the full contract treatment the review asked for.
+
+## Optional clinician-reviewed image findings
+
+[DAI-04–05 and DAI-08](../../DENTAL-AI-EXTENSIONS.md) defines future image-linked proposals, not automatic charting. A separately qualified extension must preserve original image/version references, distinguish observed restorations from proposed or completed treatment, and require authorized clinician accept/correct/reject commands. Unknown tooth numbering or orientation cannot be silently converted. Models cannot sign notes, assign completed procedures or replace signed history. Keep existing manual clinical workflows and release scope unchanged; no current C task waits for a model or dataset.

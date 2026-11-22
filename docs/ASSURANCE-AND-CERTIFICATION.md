@@ -66,3 +66,7 @@ For SOC 2, engage a qualified CPA firm and agree system boundaries, trust-servic
 5. **Public claims:** a claim of certification requires valid certificate, named entity, standard edition, scope, issuer, dates and verification. Never imply that ISO certifies us, that the source repository is certified, or that certification validates clinical decisions. Track expiry, scope changes and suspension; remove stale claims. No ISO logo use without applicable permission; follow the issuer's mark rules.
 
 Product safety/privacy controls remain release requirements whether or not voluntary certification has been purchased. A certificate becomes a release/procurement gate only when explicitly committed for that scope. No voluntary credential replaces the existing PHI, clinical, hardware, claims, recovery or legal release gates. UI remains deferred.
+
+## Dental image validation guidance
+
+Use [DAI-02 and DAI-08](DENTAL-AI-EXTENSIONS.md) for future optional dental-image AI. ANSI/ADA 1110-1:2025 is a source for applicable image annotation/data-collection requirements; record original requirement mappings, applicability and gaps without redistributing the standard. It is not a model certificate, a replacement for intended-use/regulatory assessment, or proof that benchmark performance generalizes to US general dentistry. This guidance does not add a new certification or AI qualification dependency to unchanged core release scope.

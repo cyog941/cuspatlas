@@ -82,3 +82,6 @@ This is a clinical/financial product program, not a weekend app. At minimum iden
 
 Track these against measured baselines. Competitor dissatisfaction or a free license alone does not establish adoption.
 
+## Optional dental AI follow-on packages
+
+The [dental AI extension contract](DENTAL-AI-EXTENSIONS.md) records a bounded follow-on sequence within A/I/C/B/R: validation protocol, artifact qualification, isolated experiment, clinician-reviewed downstream reuse, and optional release. It adds no dependency to existing task graphs or first-release gates. Preserve A-D6 and the imaging pilot exclusions until a separate scope decision. Do not wait for private datasets/weights or introduce a model/GPU into default setup. Assign an owner, effort/compute cap and stop date before any future experiment; unresolved candidates are deferred without delaying claims, migration, ordinary operations or UI work.

@@ -300,3 +300,7 @@ No UI layout, PDF rendering, printing pipeline, provider SDK client, collection-
 - `guarantorRef` is produced by S5; B4 and B3 consume it. This plan previously used an unproduced guarantor identifier and no longer does.
 - Report scopes `ledger.read`, `receivables.read`, `paymentDistribution.read`, `undistributedFunds.read` and `openClaims.read` are already listed in the shared registry; no new scope was added. If B10 needs an export-specific scope it must be registered in `docs/SHARED-CONTRACTS.md` first.
 - The typed command contracts and refusal sets were written against the current proposal. They are not a published OpenAPI contract until B1 and B9 land.
+
+## Optional reuse of reviewed image evidence
+
+[DAI-06](../../DENTAL-AI-EXTENSIONS.md) is an optional later consumer of clinician-accepted findings and qualified original-image references. It may reduce attachment/narrative preparation effort, but cannot invent medical necessity, infer completed treatment or codes, modify diagnostic evidence, or submit a claim based on raw model output. Existing CL-01–12 workflows, authority checks, clearinghouse qualification and reconciliation remain authoritative. Claims must still work with all image-AI extensions disabled; no existing B task or release milestone depends on a research model.

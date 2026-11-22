@@ -80,3 +80,7 @@ Model/provider/prompt/retrieval changes rerun relevant evaluations. Record datas
 6. **Replacement release:** pass the full capability, migration, security, financial, clinical, integration, recovery and support gates. AI availability does not establish replacement readiness.
 
 Each follow-on plan must name its owner, dependencies, contracts, evaluation fixtures, failure/recovery tests, review roles and measurable exit conditions. The foundation plan is not a complete implementation plan for all these modules.
+
+## Optional imaging-AI boundary
+
+[DAI-01–08](DENTAL-AI-EXTENSIONS.md) defines optional, separately qualified imaging-model adapters. Preserve the TypeScript/PostgreSQL core, shared policy layer, deterministic domain commands and current synthetic adapter. No new runtime or schema is authorized here. Model output is a versioned, untrusted proposal or derivative; I owns image provenance, C owns clinical acceptance, and B may reuse accepted evidence only through existing claim controls. All extensions default off and must fail without interrupting core workflows. This is future scope, not an implementation or new first-release prerequisite.

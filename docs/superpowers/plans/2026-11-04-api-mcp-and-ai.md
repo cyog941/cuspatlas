@@ -450,3 +450,7 @@ This plan publishes the operation surface, the scope registry, the parity and re
 It does not assert an MCP authorization revision, a model-provider arrangement, an evaluation threshold or any provider capability, because none has been verified. A11, A12, A13, A14 and A15 carry parts that are blocked-on-discovery, and the remote MCP transport in A9 is not claimed until A-S1 closes. A19 reports gaps as gaps.
 
 No UI layout, screen design or interaction design is included. The huddle projection in A18 describes a contract and a privacy rule, not a display. Nothing in this document is implemented, tested, validated, deployed or certified.
+
+## Optional follow-on dental AI packages
+
+Use [DAI-01–08 and the follow-on execution table](../../DENTAL-AI-EXTENSIONS.md) as candidate extensions of A-S2/A-S3/A11/A12. Do not renumber tasks or reopen completed synthetic work. Preserve A-D6: clinical image interpretation is excluded from first release absent an explicit later scope decision. First qualify artifact rights and a task-specific evaluation protocol; then compare at most one qualified benchmark and one model in a bounded experiment. MMOral/OralGPT are candidates, not selected dependencies. The tooth-detection repository is reference-only while its dataset/weights are unavailable. No real-provider enablement follows automatically from a synthetic or public benchmark pass. Failure or deferral affects this extension only.
